@@ -31,20 +31,7 @@ I enjoy transforming ideas into practical working prototypes and learning new te
 
 ---
 
-## 💻 My Projects
 
-| Project | Technology |
-|---|---|
-| EV Fault Detection System | ESP32, Sensors |
-| Smart Agriculture System | ESP32, IoT |
-| Fertilizer Spraying Robot | ESP32, BTS7960 |
-| SmartServe Hotel Management | ESP32, ESP-NOW |
-| Smart Shopping Trolley | ESP32, RFID |
-| Mars Rover | Robotics, Embedded Systems |
-| Water Level Indicator | BC547, LEDs, Buzzer |
-| PIR Based Automatic Control | PIR, BC547, Relay |
-
----
 
 ## 🎯 My Goals
 
